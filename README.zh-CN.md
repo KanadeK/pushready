@@ -13,13 +13,13 @@
 <p align="center">
   <a href="./README.md">English</a>
   ·
-  <a href="https://kanadek.github.io/pushready/">在线演示占位</a>
+  <a href="https://kanadek.github.io/pushready/">在线演示</a>
   ·
   <a href="./docs/PRIVACY.zh-CN.md">隐私说明</a>
 </p>
 
 > [!NOTE]
-> 演示地址为 GitHub Pages 预留地址，并不表示网站目前已经部署。
+> 在线演示已通过 GitHub Pages 部署，项目扫描仍完全在你的浏览器本地运行。
 
 ![PushReady 扫描结果](./docs/screenshot-results.png)
 

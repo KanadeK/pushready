@@ -13,13 +13,13 @@
 <p align="center">
   <a href="./README.zh-CN.md">简体中文</a>
   ·
-  <a href="https://kanadek.github.io/pushready/">Demo placeholder</a>
+  <a href="https://kanadek.github.io/pushready/">Live demo</a>
   ·
   <a href="./docs/PRIVACY.md">Privacy</a>
 </p>
 
 > [!NOTE]
-> The demo URL is reserved for GitHub Pages. It is not a claim that the site is currently deployed.
+> The public demo is deployed with GitHub Pages. Project scanning still runs entirely in your browser.
 
 ![PushReady scan results](./docs/screenshot-results.png)
 

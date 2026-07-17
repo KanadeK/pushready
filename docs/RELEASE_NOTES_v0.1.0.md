@@ -1,7 +1,6 @@
 # PushReady v0.1.0 release notes
 
-> [!NOTE]
-> This document is a pre-release draft. It does not state that v0.1.0, the GitHub Pages site, or a GitHub Release has been published.
+The public demo and its static assets were verified after deployment to GitHub Pages. The v0.1.0 tag and GitHub Release are created only after the final `main` commit passes CI, Pages deployment, and online acceptance checks.
 
 ## Project introduction
 
@@ -50,7 +49,7 @@ The guarantee covers PushReady's own code. Browsers, extensions, operating syste
 
 ## Verification results
 
-These results were observed from the completed local tree on 2026-07-16.
+These results were observed from the completed local tree and published site on 2026-07-17.
 
 | Verification                            | Final result                                                                                    |
 | --------------------------------------- | ----------------------------------------------------------------------------------------------- |
@@ -68,12 +67,16 @@ These results were observed from the completed local tree on 2026-07-16.
 | Results screenshot                      | Verified real report capture: `docs/screenshot-results.png` at a 1440x900 viewport              |
 | Mobile screenshot                       | Verified real light-theme capture: `docs/screenshot-mobile.png` at a 390x844 viewport           |
 | Real sensitive information audit        | No real secrets found; provider-shaped invalid fixtures are assembled from explicit fake pieces |
+| GitHub Pages workflow                   | Passed with the official Pages artifact deployment actions                                      |
+| Published HTTP responses                | HTTP 200 for the homepage, favicon, JavaScript bundle, and CSS bundle                           |
+| Published browser acceptance            | Demo score 44/100, Risky, 2 critical, 2 warnings, and 2 notices; severity filtering passed      |
+| Published console check                 | No browser console warnings, errors, or resource path failures                                  |
 
 ## Online demo
 
-[GitHub Pages demo placeholder](https://kanadek.github.io/pushready/)
+[Open the live GitHub Pages demo](https://kanadek.github.io/pushready/).
 
-The URL above is reserved for a future maintainer-triggered deployment. This local project work does not create a remote repository, push commits, deploy Pages, or publish a GitHub Release.
+The site is deployed from the official GitHub Pages artifact workflow. It has no backend, and project scanning remains browser-only.
 
 ## Contributors
 

@@ -1,14 +1,14 @@
-# Repository setup handoff
+# Repository publication record
 
-This checklist records remote GitHub settings that cannot be created or verified by local project work. Nothing in this document claims that a remote repository, Pages deployment, or Release currently exists.
+This document records the repository settings and publication checks used for PushReady v0.1.0.
 
 ## About
 
-Use this repository description:
+The repository uses this description:
 
 > A privacy-first browser tool that checks your project for secrets, debug leftovers, large files, and missing repository essentials before you push.
 
-Add these repository topics:
+The repository uses these topics:
 
 ```text
 developer-tools
@@ -39,26 +39,25 @@ PushReady is not a replacement for these server-side controls.
 
 The local Vite configuration uses a relative base path. The Pages workflow builds `dist`, uploads the official Pages artifact, and deploys it with GitHub's official actions.
 
-After the repository has been created and the accepted code has been pushed:
+The published repository uses GitHub Actions as the Pages source. The release acceptance check verifies:
 
-1. Open **Settings > Pages**.
-2. Select **GitHub Actions** as the build and deployment source if GitHub does not select it automatically.
-3. Run the **Deploy to GitHub Pages** workflow manually, or merge an accepted change to `main`.
-4. Verify assets and browser refresh behavior under `/pushready/`.
-5. Only then describe the following URL as live:
+1. The official Pages artifact workflow succeeds.
+2. The homepage and static assets return HTTP 200 under `/pushready/`.
+3. The built-in demo produces the expected report online.
+4. The browser console has no resource path errors.
 
-   https://kanadek.github.io/pushready/
+Live site: https://kanadek.github.io/pushready/
 
 ## v0.1.0 publication
 
-Before creating a tag or GitHub Release:
+The tag and GitHub Release are created only after:
 
-1. Run every command in the README quality-check section from a clean install.
-2. Replace every `PENDING_FINAL_VERIFICATION` value in [RELEASE_NOTES_v0.1.0.md](./RELEASE_NOTES_v0.1.0.md) with observed results.
-3. Confirm that `docs/screenshot-home.png`, `docs/screenshot-results.png`, and `docs/screenshot-mobile.png` came from the accepted local build.
-4. Inspect the final diff and test fixtures for real sensitive information.
-5. Repeat the browser Network-panel privacy check with a safe fixture.
-6. Confirm that the demo is actually reachable before removing placeholder wording from the README.
-7. Create the tag and Release through the maintainer's normal reviewed process.
+1. A clean install and every README quality command pass.
+2. [RELEASE_NOTES_v0.1.0.md](./RELEASE_NOTES_v0.1.0.md) contains observed results rather than placeholders.
+3. The three committed screenshots are confirmed as captures from the accepted build.
+4. The final diff and fixtures contain no real sensitive information.
+5. The runtime network check confirms that scanning initiates no app or cross-origin requests.
+6. CI, Pages deployment, and the live demo acceptance check all pass for the final `main` SHA.
+7. The tag SHA and final `main` SHA match exactly.
 
 The `.github/release.yml` file only organizes GitHub-generated release notes. It does not publish anything by itself.
