@@ -1,0 +1,96 @@
+name: Bug report
+description: Report a reproducible problem in PushReady
+title: '[Bug]: '
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve PushReady. Do not attach real credentials, private project files, or unredacted scan reports.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I removed or replaced all sensitive and private data.
+          required: true
+        - label: This is not a security vulnerability. I will use the private security advisory form for security reports.
+          required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Enter the app version, commit hash, or "local development".
+      placeholder: v0.1.0 or local development
+    validations:
+      required: true
+
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Safari
+        - Firefox
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: browser_version
+    attributes:
+      label: Browser and operating system version
+      placeholder: Chrome 136 on Windows 11
+    validations:
+      required: true
+
+  - type: dropdown
+    id: scan_source
+    attributes:
+      label: Scan source
+      options:
+        - Built-in example project
+        - Folder selection button
+        - Folder drag and drop
+        - No scan was started
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Use a minimal safe fixture with intentionally invalid data.
+      placeholder: |
+        1. Open...
+        2. Select...
+        3. Observe...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Include safe screenshots, rule IDs, and scan counts if useful. Never include a working secret.

@@ -1,0 +1,60 @@
+name: Rule accuracy report
+description: Report a false positive or false negative using safe, invalid sample data
+title: '[Rule]: '
+labels:
+  - rules
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never paste a real secret or private file. Reduce the case to a clearly invalid minimal fixture before submitting.
+
+  - type: input
+    id: rule
+    attributes:
+      label: Rule ID
+      placeholder: PR002
+    validations:
+      required: true
+
+  - type: dropdown
+    id: result
+    attributes:
+      label: Accuracy problem
+      options:
+        - False positive
+        - False negative
+        - Wrong severity
+        - Incorrect remediation
+    validations:
+      required: true
+
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Minimal invalid fixture
+      description: Provide only the smallest safe example needed to reproduce the behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed result
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: safe_data
+    attributes:
+      label: Data safety
+      options:
+        - label: I confirm that the fixture is invalid, synthetic, and contains no private project data.
+          required: true

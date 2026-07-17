@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/KanadeK/pushready/security/advisories/new
+    about: Report vulnerabilities privately. Do not open a public issue.
+  - name: Privacy model
+    url: https://github.com/KanadeK/pushready/blob/main/docs/PRIVACY.md
+    about: Read what stays local and what remains outside PushReady's guarantee.

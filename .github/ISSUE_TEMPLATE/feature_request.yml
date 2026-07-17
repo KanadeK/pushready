@@ -1,0 +1,50 @@
+name: Feature request
+description: Propose a focused improvement that preserves PushReady's local-first model
+title: '[Feature]: '
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        PushReady v0.1.0 is intentionally focused. Review the README roadmap before proposing v0.2.0 or v0.3.0 work.
+
+  - type: checkboxes
+    id: principles
+    attributes:
+      label: Project fit
+      options:
+        - label: I searched existing issues and the roadmap.
+          required: true
+        - label: This proposal does not require uploading project files, telemetry, accounts, or a backend.
+          required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What pre-push problem should PushReady help solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the smallest useful browser-only interaction.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Explain current workarounds or dedicated tools that already address the problem.
+
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy, compatibility, and accessibility
+      description: Note effects on local processing, browser support, keyboard use, translations, and testability.
+    validations:
+      required: true
